@@ -8,7 +8,7 @@ Welcome to the rails4-notes wiki!
     * **config.ru** 	Rack configuration for Rack based servers used to start the application.  
     * **db/** 	Contains your current database schema, as well as the database migrations.  
     * **Gemfile** 	Used by the Bundler gem.  
-    * **Gemfile.lock** 	Used by the Bundler gem.  
+    * **Gemfile.lock** 	Used by the Bundler gem. **(don't gitignore this file!)**   
     * **lib/** 	Extended modules for your application.  
     * **log/** 	Application log files.  
     * **public/** 	The only folder seen by the world as-is. Contains static files and compiled assets.  
