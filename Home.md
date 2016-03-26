@@ -1,7 +1,7 @@
 Welcome to the rails4-notes wiki!
 
 + create new rails project: rails new _project-name_
-* File/Folder located inside a project folder and purpose  
+* Files/Folders located inside a project folder and purpose  
     * **app/** 	Contains the controllers, models, views, helpers, mailers and assets for your application.   
     * **bin/** 	Contains the rails script that starts your app and can contain other scripts you use to setup, deploy or run your application.  
     * **config/** 	Configure your application's routes, database, and more.  
@@ -17,7 +17,7 @@ Welcome to the rails4-notes wiki!
     * **test/** 	Unit tests, fixtures, and other test apparatus. These are covered in Testing Rails Applications.
     * **tmp/** 	Temporary files (like cache, pid, and session files).  
     * **vendor/** 	A place for all third-party code. In a typical Rails application this includes vendored gems.  
-
+* How to start your rails server: _project-name/_bin/rails server (will start in development mode by default)
 
 
 
