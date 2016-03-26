@@ -17,7 +17,7 @@ Welcome to the rails4-notes wiki!
     * **test/** 	Unit tests, fixtures, and other test apparatus. These are covered in Testing Rails Applications.
     * **tmp/** 	Temporary files (like cache, pid, and session files).  
     * **vendor/** 	A place for all third-party code. In a typical Rails application this includes vendored gems.  
-* How to start your rails server: **_project-name_/bin/rails server **(will start in development mode by default)
+* How to start your rails server: **_project-name_/bin/rails server** (will start in development mode by default)
 
 
 
