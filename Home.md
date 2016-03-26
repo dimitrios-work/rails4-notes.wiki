@@ -16,7 +16,7 @@ Welcome to the rails4-notes wiki!
     * **README.rdoc** 	This is a brief instruction manual for your application. You should edit this file to tell others what your application does, how to set it up, and so on.  
     * **test/** 	Unit tests, fixtures, and other test apparatus. These are covered in Testing Rails Applications.
     * **tmp/** 	Temporary files (like cache, pid, and session files).  
-    * **vendor/** 	A place for all third-party code. In a typical Rails application this includes vendored gems. You can also package all your gems in here (for distribution along with your app for example), using **bundle package**  
+    * **vendor/** 	A place for all third-party code. In a typical Rails application this includes vendored gems. You can also package all your gems in here (for distribution along with your app for example), using **bundle package** and deploy using **bundle install --local**, this way you can bundle gems not available in rubygems for example.  
 * How to start your rails server: **_project-name_/bin/rails server** (will start in [development mode](https://github.com/dimitrios-work/rails4-notes/wiki/Modes-of-operation) by default)
 
 
