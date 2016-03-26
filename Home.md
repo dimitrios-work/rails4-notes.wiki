@@ -1,7 +1,7 @@
 Welcome to the rails4-notes wiki!
 
 + create new rails project: rails new _project-name_
-* File/Folder 	Purpose  
+* File/Folder located inside a project folder and purpose  
     * app/ 	Contains the controllers, models, views, helpers, mailers and assets for your application.   
     * bin/ 	Contains the rails script that starts your app and can contain other scripts you use to setup, deploy or run your application.  
     * config/ 	Configure your application's routes, database, and more.  
