@@ -8,9 +8,8 @@
 
 
 Bundler can be configured with different gem dependencies depending on the environment, e.g. the Gemfile can contain:  
-      ```group :development do  
-
-         gem 'pry-rails'  
+      ```group :development do    
+         gem 'pry-rails'    
       end```
 
 `group :development, :test, :production do  `
